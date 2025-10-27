@@ -1,0 +1,7 @@
+/home/kanimum/Workspace/cpu_emu/C/build/CMakeFiles/test.dir
+/home/kanimum/Workspace/cpu_emu/C/build/CMakeFiles/edit_cache.dir
+/home/kanimum/Workspace/cpu_emu/C/build/CMakeFiles/rebuild_cache.dir
+/home/kanimum/Workspace/cpu_emu/C/build/test/CMakeFiles/UnitTests.dir
+/home/kanimum/Workspace/cpu_emu/C/build/test/CMakeFiles/test.dir
+/home/kanimum/Workspace/cpu_emu/C/build/test/CMakeFiles/edit_cache.dir
+/home/kanimum/Workspace/cpu_emu/C/build/test/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,32 @@
+# Test program for CPU emulator
+# Each line is a hex byte: OpCode(4 bits) + Immediate(4 bits)
+# Format: [OpCode][Immediate]
+
+# 1. Load initial values into registers
+3A  # MovA 10 (A = 10)
+78  # MovB 8  (B = 8)
+
+# 2. Test register operations
+14  # MovAB   (B = value of A, so B = 10)
+49  # MovBA   (A = value of B, so A = 10)
+
+# 3. Test arithmetic with overflow
+07  # AddA 7  (A = 10 + 7 = 17 -> A = 1 with overflow, FR = 1)
+59  # AddB 9  (B = 10 + 9 = 19 -> B = 3 with overflow, FR = 1)
+
+# 4. Test conditional jump based on overflow flag
+E8  # Jmc 8  (Jump to address 8 if FR=1, which it should be)
+
+# Instructions that should be skipped by jump:
+30  # MovA 0  (Should be skipped)
+70  # MovB 0  (Should be skipped)
+
+# Address 8: Continue execution here after jump
+21  # InA    (A = input port value)
+B5  # OutIm 5 (Output port = 5)
+47  # MovBA   (A = value of B, which is 3)
+91  # OutB    (Output port = value of B, which is 3)
+
+# Final jump to end program
+FF  # Jmp 15 (Jump to the end)
+

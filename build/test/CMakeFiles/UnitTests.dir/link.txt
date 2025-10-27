@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/UnitTests.dir/link.d CMakeFiles/UnitTests.dir/test_main.c.o -o UnitTests  -lcmock -lunity
